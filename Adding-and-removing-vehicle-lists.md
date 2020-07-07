@@ -1,4 +1,4 @@
-# How to add custom tones
+# Adding and removing vehicle lists
 ### This works for both adding new tones, as well as replacing default tones
 
 ***
