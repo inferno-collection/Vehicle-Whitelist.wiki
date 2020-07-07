@@ -1,4 +1,4 @@
-# Commands List for Pass Alarm
+# Commands List for Vehicle Whitelist
 
 <required\>
 ***
