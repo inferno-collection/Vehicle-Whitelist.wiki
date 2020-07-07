@@ -2,4 +2,4 @@
 * [Installation Guide](https://github.com/inferno-collection/Vehicle-Whitelist/wiki/Installation-Guide)
 * [Command List](https://github.com/inferno-collection/Vehicle-Whitelist/wiki/Command-List)
 * [Tutorials](https://github.com/inferno-collection/Vehicle-Whitelist/wiki/Tutorials)
-  * [Adding and removing vehicle list](https://github.com/inferno-collection/Vehicle-Whitelist/wiki/How-to-use-the-pass-alarm)
+  * [Adding and removing vehicle lists](https://github.com/inferno-collection/Vehicle-Whitelist/wiki/How-to-use-the-pass-alarm)
