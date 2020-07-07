@@ -1,5 +1,4 @@
 # Adding and removing vehicle lists
-### This works for both adding new tones, as well as replacing default tones
 
 ***
 1. Open the top level folder (`resources/[local]/[inferno-collection]/inferno-vehicle-whitelist`)
