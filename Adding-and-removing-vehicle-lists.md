@@ -62,4 +62,4 @@ if Class == "police" or Class == "fireems" or Class == "military" or Class == "c
 12. Enjoy!
 ***
 
-If you have any troubles, suggestions, feedback, etc, please [check the Wiki](https://github.com/inferno-collection/Fire-EMS-Pager/wiki), [create a new issue](https://github.com/inferno-collection/Fire-EMS-Pager/issues/new), and/or [contact us on Discord](https://discord.gg/5GZ3Jzt).
+If you have any troubles, suggestions, feedback, etc, please [check the Wiki](https://github.com/inferno-collection/Vehicle-Whitelist/wiki), [create a new issue](https://github.com/inferno-collection/Vehicle-Whitelist/issues/new), and/or [contact us on Discord](https://discord.gg/5GZ3Jzt).
